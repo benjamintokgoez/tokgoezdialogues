@@ -57,8 +57,9 @@ books: []
 
 Write the finished post here, in Markdown.
 
-<!-- Optional: to publish the raw walk transcript too, add a line with
-     <!-- TRANSCRIPT --> and put the conversation below it. -->
+<!-- Optional: to publish the raw walk transcript as a walk.log tab, add the
+     TRANSCRIPT marker comment (see README.md) on its own line, then paste the
+     conversation below it. Don't write the marker itself in this hint. -->
 EOF
 
 echo "Created $FILE"
